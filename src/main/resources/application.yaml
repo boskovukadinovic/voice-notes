@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: voice-notes
+  datasource:
+    url: jdbc:postgresql://localhost:5432/voice_notes
+    username: postgres
+    password: admin
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
